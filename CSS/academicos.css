@@ -1,0 +1,67 @@
+body{
+    background:url(../imagenes/11.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+div{
+    width: 50%;
+    background: rgb(52, 140, 178);
+    margin: 40px;
+    padding: 20px;
+    border: 10px groove #82989d;
+
+}
+
+h1{
+    color:rgba(46, 83, 72, 0.964);
+    font-size: 60px;
+    font-family: 'Times New Roman';
+    text-align: center;
+
+}
+
+h2{
+    color:rgb(162, 132, 40);
+    font-size: 55px;
+    font-family:'Courier New';
+    text-align: left;
+
+}
+
+
+p{
+    color:rgb(23, 79, 113);
+    font-size: 20px;
+    font-family:'Courier New';
+    text-align: justify;
+}
+
+
+a{
+            font-size: 30px;
+            text-decoration: none ;
+            margin: 15px;
+            color: rgb(79, 79, 121);
+            background: azure;
+            padding:10px ;
+            display: inline-block;
+            font-family: arial;
+            box-shadow:0px 5px 0px rgb(43, 95, 115);
+
+
+        }
+
+        a:hover{
+            box-shadow: 0px 5px 0px rgb(192, 147, 147);
+            background: beige;
+            color: #c5d4ca;
+
+        }
+
+        a:active{
+            box-shadow: none;
+            background: gray;
+            color: rgb(56, 81, 132);
+        }
